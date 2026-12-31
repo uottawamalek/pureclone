@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=PureClone
+GenericName=Reference Image Board
+Comment=Ultra-fast, theme-following PureRef replacement for Linux/Wayland
+Exec=pureclone %F
+Icon=pureclone
+Terminal=false
+Type=Application
+Categories=Graphics;2DGraphics;Viewer;
+MimeType=application/x-pureclone;application/x-pureref;image/png;image/jpeg;image/webp;image/gif;image/svg+xml;
+StartupNotify=true
+StartupWMClass=pureclone
+Keywords=reference;moodboard;pureref;art;canvas;images;

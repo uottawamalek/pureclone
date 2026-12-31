@@ -1,0 +1,18 @@
+// Optional Niri window-rules & keybinds for PureClone
+// Paste the blocks you want into ~/.config/niri/config.kdl
+
+window-rule {
+    match app-id=r#"^pureclone$"#
+    // PureClone draws a borderless zero-chrome canvas natively
+    draw-border-with-background false
+}
+
+// Optional: bind a key to toggle Wayland click-through tracing mode
+// binds {
+//     Mod+Shift+T { spawn "pureclone" "--toggle-clickthrough"; }
+// }
+
+// Optional: add to your vernissage/lemma theme-switch hook (PureClone already
+// watches qt6ct, Kvantum, GTK/Lemma CSS & XDG Portal automatically, but this
+// forces an instant 0ms reload if you ever switch custom themes):
+//   pureclone --reload-theme

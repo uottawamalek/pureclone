@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-pureclone">
+    <comment>PureClone Reference Board</comment>
+    <glob pattern="*.pclone"/>
+    <magic priority="80">
+      <match type="string" offset="0" value="PClone01"/>
+    </magic>
+  </mime-type>
+  <mime-type type="application/x-pureref">
+    <comment>PureRef Scene File</comment>
+    <glob pattern="*.pur"/>
+  </mime-type>
+</mime-info>
