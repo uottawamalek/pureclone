@@ -40,3 +40,8 @@ ctest --test-dir build --output-on-failure
 | Add Note / Group / Ungroup | `Ctrl+N` / `Ctrl+G` / `Ctrl+Shift+G` |
 | Pen / Highlighter / Arrow Markup | `D` / `Shift+D` / `A` |
 | Reload Theme / Preferences | `Ctrl+Shift+T` / `Ctrl+,` |
+
+## License
+Copyright 2026 uottawamalek. Licensed under the [Apache License 2.0](LICENSE).
+
+PureClone is an independent project. It is not affiliated with or endorsed by the makers of PureRef.
